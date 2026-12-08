@@ -16,5 +16,7 @@ A Python desktop application built with **Tkinter** that automatically organizes
 ## How to Run
 1. Ensure Python 3.x is installed on your system.
 2. Run the script:
-   bash
+   ```bash
    python organizer.py
+   ```
+3. Click **Browse** to choose a target folder and click **Organize Files**.
